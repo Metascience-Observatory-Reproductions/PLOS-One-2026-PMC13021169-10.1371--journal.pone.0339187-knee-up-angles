@@ -14,6 +14,10 @@ approach to assessing lower limb muscular strength." *PLOS One* 2026; 21(3): e03
 [doi:10.1371/journal.pone.0339187](https://doi.org/10.1371/journal.pone.0339187) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC13021169).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 S4 File, `pone.0339187.s004.xlsx` (Sheet1), transcribed to `kneeup_correction.csv`: 25 subjects (`sub1`-`sub25`)
@@ -182,7 +186,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding Statement). "The authors declare that financial support was received for the research, authorship, and/or publication of this article. This study was supported by Samsung Electronics, Republic of Korea. Additional support was provided by the National Research Foundation of Korea (NRF), funded by the Korean government (MSIT) (Grant No. 2020R1A2B5B01002395), and by the Korea Institute for Advancement of Technology (KIAT), funded by the Korean government (MOTIE) (Grant No. P0020535, The Competency Development Program for Industry Specialists). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
